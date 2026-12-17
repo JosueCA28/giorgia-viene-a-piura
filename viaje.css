@@ -1,0 +1,84 @@
+/* Maqueta del Perú */
+#ruta,#boleto{padding:0;border-radius:0;box-shadow:none;background:transparent;max-height:99dvh}
+#ruta::backdrop{background:radial-gradient(ellipse at 50% 45%,#84e7ea 5%,#36c7de 53%,#1788cc 100%)}
+#ruta{width:min(100vw,95dvh,830px);max-width:100vw;overflow:hidden}
+#ruta h2{font-size:clamp(1.65rem,min(5.5vh,6.8vw),3.3rem);margin:.25em 0 .08em;text-shadow:0 3px 0 #fff9}
+#ruta em{font:400 1.13em Pacifico;color:#fff;text-shadow:0 4px 0 #197eb8}
+#ruta .close,#boleto .close{top:8px;right:10px;background:#fff;box-shadow:0 4px 10px #18467722}
+#world{width:100%;aspect-ratio:10/9;position:relative;isolation:isolate;margin:auto}
+#world canvas,#flat{width:100%;height:100%;display:block;position:absolute;inset:0}
+#flat{background:url(assets/relieve.webp) center/contain no-repeat}
+#flat svg{width:100%;height:100%}
+.city{position:absolute;pointer-events:none;font-size:clamp(1rem,min(3.3vh,4.2vw),1.8rem);font-weight:1000;letter-spacing:-.045em;color:var(--ink);text-shadow:0 3px 3px #0002;paint-order:stroke fill;-webkit-text-stroke:.24em white;transform:translate(.62em,-105%)}
+#piura{color:#d73f25}
+.city.arrived{animation:pop .5s var(--pop)}
+/* Boleto de dos caras con muescas y talón perforado */
+#boleto{width:min(100vw,775px);max-width:100vw;padding:70px 5px 30px;perspective:1400px}
+#boleto::backdrop{background:#0c315bb5}
+#paper{width:min(92%,640px);margin:0 auto;transform-style:preserve-3d;transform:rotateX(var(--x,1deg)) rotateY(var(--y,0deg)) rotateZ(-2deg);transition:transform .28s ease-out;font-size:clamp(14px,2.25vw,18px)}
+#sides{display:grid;transform-style:preserve-3d;transition:transform .85s cubic-bezier(.22,.78,.26,1);border-radius:20px;box-shadow:0 7px 0 -3px #eee6d8,0 26px 34px -9px #03182f66}
+.flipped #sides{transform:rotateY(180deg)}
+#paper article{grid-area:1/1;backface-visibility:hidden;border-radius:18px;overflow:hidden;background-color:#fffaf0;display:flex;flex-direction:column;text-align:left}
+#front{mask:radial-gradient(circle 12px at left calc(100% - 5.4em),transparent 96%,black) left/51% 100% no-repeat,radial-gradient(circle 12px at right calc(100% - 5.4em),transparent 96%,black) right/51% 100% no-repeat}
+.ticket-top{display:flex;justify-content:space-between;align-items:center;color:white;padding:1em 1.65em;background:repeating-linear-gradient(125deg,#0000 0 5px,#ffffff0d 5px 6px),#153f70}
+.ticket-top h2{font-size:1em;letter-spacing:.08em;font-weight:900;text-transform:uppercase;display:flex;align-items:center;gap:.7em}
+.ticket-top svg{transform:rotate(55deg)}
+.ticket-top span{letter-spacing:.07em;color:#ffe69d;font-weight:900}
+.destinations{display:flex;align-items:center;justify-content:space-between;font-size:3.6em;line-height:1.05;letter-spacing:-.04em;font-weight:1000;text-align:center;padding:.5em .47em .42em;background:linear-gradient(#a8dfff77,#fffaf0 96%),url(assets/piura.png) center 36%/100% auto}
+.destinations small{display:block;font-size:.33em;font-weight:800;letter-spacing:0}
+.flight-line{width:48%;position:relative;border-top:3px dashed #39648e88}
+.flight-line:before,.flight-line:after{content:'';display:block;position:absolute;top:-7px;width:10px;height:10px;background:var(--red);border-radius:50%}
+.flight-line:after{right:0}
+.flight-line img{position:absolute;width:65%;top:0;left:50%;transform:translate(-50%,-54%);filter:drop-shadow(0 9px 6px #21528838)}
+dl{display:flex;justify-content:space-between;padding:0 1.7em 1.15em;margin:0}
+dl div+div{text-align:right}
+dt,.stub span{font-size:.8em;text-transform:uppercase;letter-spacing:.08em;color:#496581;font-weight:900}
+dd{font-size:1.55em;font-weight:1000}
+.stub{position:relative;border-top:2px dashed #ccd0cd;height:5.4em;padding:1em 1.75em;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.stub span{font-size:.75em;letter-spacing:.15em}
+.barcode{width:64%;height:2em;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 6px,var(--ink) 6px 7px,transparent 7px 9px,var(--ink) 9px 14px,transparent 14px 16px,var(--ink) 16px 18px,transparent 18px 22px)}
+.stamp{height:5.2em;aspect-ratio:1;position:absolute;bottom:.5em;right:9%;border:3px double currentColor;outline:2px solid;outline-offset:2px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#dc483d;transform:rotate(-17deg);font-size:.84em;letter-spacing:.08em;font-weight:1000;background:#fffaf0e0}
+.stamp svg{transform:rotate(58deg);width:1.6em;height:1.6em}
+#back{transform:rotateY(180deg);background:url(assets/piura.png) center bottom/cover;border:10px solid #fffaf0;text-align:center!important}
+#back p{font-weight:1000;font-size:1.65em;text-align:center;padding-top:1.35em;line-height:1.22}
+#back em{font:400 2.1em Pacifico;color:#e7423c;text-shadow:0 3px #fff}
+.ticket-actions{display:flex;justify-content:center;gap:15px;margin-top:45px}
+.ticket-actions .btn{font-size:clamp(.8rem,2.3vw,1rem);padding:0 1.1em}
+#sorpresa{width:min(92vw,510px);border-radius:20px;padding:0 0 30px;background:#fffaf1}
+.postcard{background:url(assets/piura.png) center 90%/cover;height:clamp(95px,17vh,160px)}
+#sorpresa h2{font:400 2rem Pacifico;color:#d34539;text-align:left;margin:14px 8% 0}
+#sorpresa p{margin:10px 8%;font-size:1.025rem;text-align:left;line-height:1.43}
+#sorpresa .sign{font-weight:1000}
+#otra{margin-top:12px;font-size:clamp(.87rem,3.9vw,1rem);padding-inline:1.15em;}
+.particle{position:fixed;pointer-events:none;z-index:12}
+@media(max-width:520px){
+ .ticket-top{padding:1.2em}
+ .ticket-top h2,.ticket-top span{font-size:.87em;letter-spacing:.035em}
+ .destinations{font-size:2.75em;padding:1.08em .35em}
+ .flight-line{width:43%}
+ .flight-line img{width:86%}
+ dl{padding:0 1em 1.55em}
+ dt{font-size:.75em}
+ .stub{padding:1em}
+ .stamp{right:6%}
+ .ticket-actions{gap:9px}
+ .ticket-actions .btn{padding:0 .8em}
+ #sorpresa p{font-size:1rem}
+}
+@media(max-width:360px){
+ .ticket-actions{flex-direction:column;align-items:center;gap:14px;margin-top:30px}
+ .ticket-top h2{font-size:.78em}
+ .destinations{font-size:2.4em}
+ #ruta .close{width:32px;height:32px}
+}
+@media(max-height:550px) and (orientation:landscape){
+ #ruta{width:100vw}
+ #world{width:92dvh}
+ #ruta h2{margin:0;font-size:1.45rem}
+ #boleto{padding:46px 0 16px}
+ #paper{width:80%;font-size:12px;max-width:410px}
+ .ticket-actions{margin-top:20px}
+ .ticket-actions .btn{font-size:.8rem}
+}
+@media(prefers-reduced-motion:reduce){#paper{transform:none}}
+

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Viaje a Piura//Giorgia//ES
+BEGIN:VEVENT
+UID:giorgia-piura-20261224T1500@viaje.local
+DTSTAMP:20261217T210000Z
+DTSTART:20261224T200000Z
+SUMMARY:Vuelo de Giorgia de Lima a Piura
+LOCATION:Lima\, Perú
+DESCRIPTION:Salida programada a las 15:00 h de Perú.
+END:VEVENT
+END:VCALENDAR
+
