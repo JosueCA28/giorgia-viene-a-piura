@@ -1,0 +1,18 @@
+# Sitio personal. No debe aparecer en buscadores.
+User-agent: *
+Disallow: /
+
+# Se permite solo a los lectores de vista previa de enlaces
+# (WhatsApp, Facebook, Telegram, X) para que el enlace compartido
+# muestre la imagen y el titulo. Estos no indexan el sitio.
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
