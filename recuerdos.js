@@ -53,7 +53,7 @@ window.memories=(()=>{
   function schedule(){
     clearTimeout(timer);
     if(playing && album.open && !viewer.open && !document.hidden && !touch)
-      timer=setTimeout(()=>go(selected+1),2700);
+      timer=setTimeout(()=>go(selected+1),2000);
   }
   function setPlay(value){
     playing=value;
